@@ -3,6 +3,8 @@
 // @namespace    scanner
 // @version      0.1
 // @description  Pobieranie paragonów html z lidl.pl
+// @updateURL    https://github.com/IgorWalkowiak/paragoniq-scanners/raw/refs/heads/master/src/lidl.user.js
+// @downloadURL  https://github.com/IgorWalkowiak/paragoniq-scanners/raw/refs/heads/master/src/lidl.user.js
 // @match        https://www.lidl.pl/mre*
 // @match        https://www.lidl.pl/mla*
 // @grant        none

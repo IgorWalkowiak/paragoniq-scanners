@@ -3,6 +3,8 @@
 // @namespace    scanner
 // @version      0.1
 // @description  Pobieranie paragonów pdf z moja.biedronka.pl
+// @updateURL    https://github.com/IgorWalkowiak/paragoniq-scanners/raw/refs/heads/master/src/biedronka.user.js
+// @downloadURL  https://github.com/IgorWalkowiak/paragoniq-scanners/raw/refs/heads/master/src/biedronka.user.js
 // @match        https://moja.biedronka.pl/panel/paragons*
 // @grant        none
 // ==/UserScript==
