@@ -20,7 +20,7 @@
 
     let receiptIds = [];
 
-    // Pobieranie listy ID z odpowiedzi API
+    // Pobieranie listy ID z odpowiedzi API - test update
     function extractReceiptIds(data) {
         const ids = new Set();
 
